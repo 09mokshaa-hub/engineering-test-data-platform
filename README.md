@@ -179,7 +179,7 @@ Returns aggregated measurement statistics grouped by parameter and unit, includi
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/09mokshaa-hub/engineering-test-data-platform.git
 cd engineering-test-data-platform
 ```
 
